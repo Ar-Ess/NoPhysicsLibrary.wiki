@@ -1,3 +1,16 @@
 # NO PHYSICS LIBRARY
 
-The start of the end :)
+// Explanation, what is no physics library
+// What you can do with it
+
+## How to build it
+
+// How to build the library and use it
+
+## 3rd Party Libraries
+
+// All third party
+
+## Contributors
+
+// List of contributors

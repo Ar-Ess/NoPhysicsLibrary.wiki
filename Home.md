@@ -1,7 +1,10 @@
 # NO PHYSICS LIBRARY
 
 // Explanation, what is no physics library
+
 // What you can do with it
+
+// Explanation of coordinates system
 
 ## How to build it
 

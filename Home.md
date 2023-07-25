@@ -1,10 +1,18 @@
 # NO PHYSICS LIBRARY
 
-// Explanation, what is no physics library
+Nowadays, sound designers must hard-code any acoustic effect in their video game, because there is not any module that automatizes the real audio behavior depending on the physical environment. 
 
-// What you can do with it
+That is what NoPhysicsLibrary is: a C++ library that allows developers to create their own 2D world, apply realistic physics to it, and play sfx that change depending on the environment.
 
-// Explanation of coordinates system
+Also, it features a wide range of acoustic effects automatically applied to your sounds, such as:
+- Panning
+- Volume Attenuation
+- Sound Oclusion
+- Frequential Attenuation
+- Sound Delay
+- Pitch Shifting
+
+It is important to note that this library uses as a coordinate reference system the positive left to right X, positive top to bottom Y.
 
 ## How to build it
 

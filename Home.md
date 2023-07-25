@@ -12,7 +12,7 @@
 
 ## 3rd Party Libraries
 
-// All third party
+ - [SoLoud: C++ Audio Library](https://github.com/jarikomppa/soloud)
 
 ## Contributors
 

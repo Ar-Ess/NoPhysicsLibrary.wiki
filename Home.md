@@ -16,4 +16,7 @@
 
 ## Contributors
 
-// List of contributors
+ - Martí Buxeda Sardans (Owner)
+ - David de la Torre (Theory / Physics)
+ - David Font (Theory / Audio)
+ - Ramón Parejo Cuéllar (Theory / Programming / Physics)

@@ -27,4 +27,3 @@ It is important to note that this library uses as a coordinate reference system 
  - Martí Buxeda Sardans (Owner)
  - David de la Torre (Theory / Physics)
  - David Font (Theory / Audio)
- - Ramón Parejo Cuéllar (Theory / Programming / Physics)
